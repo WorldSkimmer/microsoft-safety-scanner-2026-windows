@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_microsoft-safety-scanner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_microsoft-safety-scanner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Microsoft Safety Scanner 2026 is the current build of Microsoft's one-shot malware scanner, signed 29 November 2026 as version 1.463.531.0 (228 MB, single file msert.exe). It is not an antivirus suite and does not install anything: you run the file, pick a scan type, and when the scan finishes you close the window. The package carries its own definitions and stops working ten days after the day it was downloaded, so the copy you use should always be the one from the current period.
@@ -22,7 +22,7 @@ The first screen offers three radio buttons: Quick scan checks the places malwar
 ![Microsoft Safety Scanner 2026 scan results page reporting that no viruses, spyware or unwanted software were detected](screenshots/mss-2026-scan-results.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_microsoft-safety-scanner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_microsoft-safety-scanner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## What's inside
@@ -105,7 +105,7 @@ Quick scan checks memory, startup items and the folders malware usually uses and
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_microsoft-safety-scanner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_microsoft-safety-scanner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## License
